@@ -1,0 +1,26 @@
+.box{
+    height: 85vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    .profile-picture{
+        height: fit-content;
+        img{
+            height: 400px;
+            width: 400px;
+
+        }
+    }
+    .profile-description{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 15px;
+        button{
+            border-radius: 50px;
+        }
+    }
+}
