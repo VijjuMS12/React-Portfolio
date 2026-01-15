@@ -1,6 +1,7 @@
 import App from '../App'
 import HomePage from '../Pages/HomePage/HomePage'
 import ProjectPage from '../Pages/ProjectPage/ProjectPage'
+import ProjectDetails from '../Pages/ProjectDetails/ProjectDetails'
 
 import { createBrowserRouter } from 'react-router-dom'
 
@@ -15,9 +16,13 @@ const my_router = createBrowserRouter(
 
                 },
                 {
-                    path:'/projects',
+                    path:'/project',
                     element: <ProjectPage/>
 
+                },
+                {
+                    path:'/project/:id',
+                    element: <ProjectDetails />
                 }
             ]
         }

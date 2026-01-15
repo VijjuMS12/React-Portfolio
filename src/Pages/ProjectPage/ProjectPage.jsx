@@ -5,8 +5,8 @@ const ProjectPage = () => {
     return (
         <div className="container">
             {
-                projectList.map((projects, index) => (
-                    <ProjectCard projects={projects} key={projects.id} />
+                projectList.map((project, index) => (
+                    <ProjectCard project={project} key={project.id} />
                 ))
             }
         </div>
